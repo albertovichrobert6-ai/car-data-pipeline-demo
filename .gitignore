@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Office temp files
+~$*.xlsx
+
+# Local working folders
+_extracted/
+_remote_repo/
+_zip_list.txt
