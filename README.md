@@ -19,7 +19,7 @@ This package is artifact-first: it is meant to help a client review the data del
 | Snapshot date | April 4, 2026 |
 | Final normalized records | 18 vehicles |
 | Normalized schema | 24 columns |
-| Source workbooks | 4 country files |
+| Source workbooks | 3 country files |
 | Downloaded photos | 401 files across 18 mapped folders |
 | Main review file | [`LATEST/final_all_sources.xlsx`](LATEST/final_all_sources.xlsx) |
 
@@ -30,11 +30,10 @@ This package is artifact-first: it is meant to help a client review the data del
 | China | 1 | 24 | `che168` | Photos and source workbook included |
 | Germany | 9 | 194 | `mobilede` | Largest photo set in this run |
 | Japan | 8 | 183 | `carsensor` | Photos and source workbook included |
-| Korea | 0 | 0 | Source workbook only | File retained for completeness in this snapshot |
 
 ## What This Demonstrates
 
-- Multi-source automotive listing extraction across four market feeds.
+- Multi-source automotive listing extraction across three market feeds.
 - Schema normalization into one consolidated workbook with a shared 24-column layout.
 - Currency-enriched pricing fields in `KRW`, `CNY`, `EUR`, and `RUB`, alongside the original source currency.
 - Direct row-to-photo mapping through the `PhotoFolderName` field.
@@ -46,7 +45,6 @@ This package is artifact-first: it is meant to help a client review the data del
 - [`LATEST/sources/China/rows.xlsx`](LATEST/sources/China/rows.xlsx): source-level output for China.
 - [`LATEST/sources/Germany/rows.xlsx`](LATEST/sources/Germany/rows.xlsx): source-level output for Germany.
 - [`LATEST/sources/Japan/rows.xlsx`](LATEST/sources/Japan/rows.xlsx): source-level output for Japan.
-- [`LATEST/sources/Korea/rows.xlsx`](LATEST/sources/Korea/rows.xlsx): source-level output for Korea, included even though this run returned zero rows.
 - [`LATEST/photos/`](LATEST/photos): downloaded image assets grouped by market and vehicle folder.
 - [`archive/run_test_20260404_115707/`](archive/run_test_20260404_115707): frozen archive copy of the same run for reference.
 
@@ -82,7 +80,6 @@ This makes it easy to review both the market-specific raw capture and the cross-
 |   |   |-- China/rows.xlsx
 |   |   |-- Germany/rows.xlsx
 |   |   |-- Japan/rows.xlsx
-|   |   `-- Korea/rows.xlsx
 |   `-- photos/
 |       |-- China/
 |       |-- Germany/
